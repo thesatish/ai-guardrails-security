@@ -1,0 +1,20 @@
+[project]
+name = "ai-guardrails-learning"
+version = "0.1.0"
+description = "Hands-on projects for learning AI guardrails, evaluation, and multi-tenant agent security."
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.0",
+    "langsmith>=0.1",
+    "mcp>=2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = [
+    "project1_guardrails/tests",
+    "project2_agent_eval/tests",
+    "project3_secure_agent/tests",
+]
+addopts = "-v"
+
